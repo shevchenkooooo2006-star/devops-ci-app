@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 env:
-  IMAGE_NAME: ghcr.io/${{ github.repository }}-new
+  IMAGE_NAME: ghcr.io/${{ github.repository }}-v2
 
 jobs:
   lint:
